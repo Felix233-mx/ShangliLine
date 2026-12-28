@@ -1,7 +1,7 @@
 {
   "channel": "schedule",
-  "enabled": false,
-  "minimum": 30,
-  "latest": 30,
-  "message": "上理Line 课表试验版 02"
+  "enabled": true,
+  "minimum": 31,
+  "latest": 31,
+  "message": "强制更新测试 · 无需下载。测试结束后请点「重新检查」。如仍提示更新，请稍后再试。"
 }
