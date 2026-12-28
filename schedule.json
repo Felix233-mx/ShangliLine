@@ -1,0 +1,7 @@
+{
+  "channel": "schedule",
+  "enabled": false,
+  "minimum": 30,
+  "latest": 30,
+  "message": "上理Line 课表试验版 02"
+}
