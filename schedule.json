@@ -1,7 +1,10 @@
 {
   "channel": "schedule",
-  "enabled": false,
+  "enabled": true,
   "minimum": 30,
-  "latest": 30,
-  "message": "上理Line 课表试验版 02"
+  "latest": 32,
+  "version": "课表试验版 04",
+  "bytes": 17966637,
+  "sha256": "d43237db495d44cd13d15934c62b932c58d73731c18fe034e5487db3bc50f5b0",
+  "message": "优化低速网络下的下载速度显示。\n网络中断时，显示自动重试次数及续传提示。"
 }
